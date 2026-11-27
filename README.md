@@ -4,13 +4,13 @@
 </p>
 
 <p align="center">
-  <a href="https://preetpatel.dev">
+  <a href="https://preet-patel.dev">
     <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-stack+developer+in+the+making;I+build+tools+I+actually+use+every+week;JavaScript+%C2%B7+React+%C2%B7+Node.js+%C2%B7+Google+Cloud;Open+to+internships+and+co-op+roles" alt="Typing intro" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://preetpatel.dev"><img src="https://img.shields.io/badge/Portfolio-preetpatel.dev-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://preet-patel.dev"><img src="https://img.shields.io/badge/Portfolio-preetpatel.dev-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/preet-patel-475110376"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:preetpatel042005@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=Preet-Patel-Workplace&style=for-the-badge&color=2c5364&label=PROFILE+VIEWS" alt="Profile views" />
